@@ -1,0 +1,30 @@
+[project]
+name = "store-price-matcher"
+version = "0.1.0"
+description = "Scrape hardware-store prices and match them strictly to a reference product list"
+requires-python = ">=3.10"
+dependencies = ["requests", "beautifulsoup4", "openpyxl", "rapidfuzz"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["price_matcher*"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff", "mypy", "types-requests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.mypy]
+ignore_missing_imports = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

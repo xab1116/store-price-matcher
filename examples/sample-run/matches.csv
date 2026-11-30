@@ -1,0 +1,11 @@
+﻿code,title,pack,status,score,store_name,regular,sale,loyalty,unit,ean,url,reasons
+DEMO-001,Plokk Bauroc Classic 200x200x600mm,1 pc,matched,100,PLOKK BAUROC CLASSIC 200X200X600MM,5.59,3.39,,pc,4742213002001,https://www.bauhof.ee/et/p/012999/plokk-bauroc-classic-200x200x600mm,
+DEMO-002,Kergplokk Bauroc Acoustic 100x200x600mm,1 pc,uncertain,76,PLOKK BAUROC CLASSIC 100X200X600MM,,,,pc,4742213001011,https://www.bauhof.ee/et/p/013654/plokk-bauroc-classic-100x200x600mm,different model words (acoustic vs classic)
+DEMO-003,Kergplokk taldmikuplokk 490x185x350mm,1 pc,matched,100,KERGPLOKK TALDMIKUPLOKK 490X185X350MM,9.99,,6.99,pc,4741109161402,https://www.bauhof.ee/et/p/089178/kergplokk-taldmikuplokk-490x185x350mm,
+DEMO-004,Kergplokk Fibo tapp-liitega 3MPa 200x185x480,1 pc,no match,62,KERGPLOKK VIIS 200X185X480MM EFEKT,,,,pc,4741109121260,https://www.bauhof.ee/et/p/600522/kergplokk-viis-200x185x480mm-efekt,MPa differs (3 vs 5)
+DEMO-005,Valge tsement Uninaks 5kg CEM I 52.5R,5 kg,matched,100,"VALGE TSEMENT UNINAKS 5KG CEM I 52,5R",7.99,,5.59,pc,4740396000401,https://www.bauhof.ee/et/p/133257/valge-tsement-uninaks-5kg-cem-i-52-5r,
+DEMO-006,Valge tsement Uninaks CEM I 52.5R 25kg,25 kg,no match,99,"VALGE TSEMENT UNINAKS 5KG CEM I 52,5R",,,,pc,4740396000401,https://www.bauhof.ee/et/p/133257/valge-tsement-uninaks-5kg-cem-i-52-5r,pack differs (25 kg vs [5.0])
+DEMO-007,Tsement Schwenk Eco Cement CEM II/A-LL 42.5N 35kg,35 kg,matched,100,"TSEMENT SCHWENK ECO CEMENT CEM II/A-LL 42,5N 35KG",12.92,,9.04,pc,4751002340248,https://www.bauhof.ee/et/p/626790/tsement-schwenk-eco-cement-cem-ii-a-ll-42-5n-35kg,
+DEMO-008,Bituumenmastiks Aquastop 2.5kg,2.5 kg,matched,100,"BITUUMENMASTIKS AQUASTOP 2,5KG",24.79,,17.35,pc,5413466500406,https://www.bauhof.ee/et/p/423859/bituumenmastiks-aquastop-2-5kg,
+DEMO-009,Bituumenmastiks Ikopro Cold Adhesive 5kg,5 kg,matched,100,BITUUMENMASTIKS IKOPRO COLD ADHESIVE 5KG,41.99,,29.39,pc,5413466938438,https://www.bauhof.ee/et/p/423857/bituumenmastiks-ikopro-cold-adhesive-5kg,
+DEMO-010,Silikaattellis Silroc 250x120x65mm valge,1 pc,no match,88,SILIKAATTELLIS SILROC BRICK88 250X120X88MM ,,,,pc,4742213006658,https://www.bauhof.ee/et/p/722716/silikaattellis-silroc-brick88-250x120x88mm,"dimensions differ ([(250.0, 120.0, 65.0)] vs [(250.0, 120.0, 88.0)])"

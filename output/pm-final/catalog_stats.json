@@ -1,0 +1,93 @@
+{
+ "store": "Puumarket",
+ "urls_listed": 9169,
+ "pages_read": 9150,
+ "failed": [
+  [
+   "https://puumarket.ee/toode/kaubaalus-benders/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/katused/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-betoneks-1200x1200/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/segud/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-euro/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-fibo-1000x1000/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-ikodor-1000x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-ikodor-1200x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-bauroc-1000x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/katused/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-onewood-3000x750mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/terrass/terrassilauad/puitplastkomposiit/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-onewood-4200x450mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/terrass/terrassilauad/puitplastkomposiit/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-rae-kivitehas-1200x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-rae-kivitehas-800x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-uninaks/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/segud/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-onewood-4200x750mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/terrass/terrassilauad/puitplastkomposiit/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-bauroc-roclite-800x1200mm/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/katused/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-bauroc-stoneroc/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/katused/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-columbia-kivi/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-sakret-800x1200/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/segud/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-weber-segu-eur-epal/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/segud/"
+  ],
+  [
+   "https://puumarket.ee/toode/kaubaalus-fibo-kivi/",
+   "ValueError: no product data on https://puumarket.ee/tootekategooria/ehitusmaterjalid/plokid-ja-kivid/"
+  ]
+ ],
+ "with_price": 9038,
+ "with_sale": 3552,
+ "crawl_seconds": 13944.752443666002,
+ "requests": 9202,
+ "bytes": 1991232874,
+ "cache_hits": 0,
+ "started_at": "2026-11-29T16:33:27Z",
+ "finished_at": "2026-11-29T20:58:54Z",
+ "price_on_request": 112,
+ "reparsed_at": "2026-11-29T21:02:34Z"
+}

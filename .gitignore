@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.cache/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+
+# run output: only the final results are kept in this (private) repo
+output/*
+!output/milestone1/
+!output/sample/
+!output/pm-final/
+cache/
+
+# client workbooks: only the filled milestone results, never the original
+*.xlsx
+!output/milestone1/price-collection-filled.xlsx
+!output/sample/Ehita24-Puumarket-SAMPLE-9-products.xlsx
